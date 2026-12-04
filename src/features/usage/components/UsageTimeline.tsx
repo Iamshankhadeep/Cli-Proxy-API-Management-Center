@@ -136,7 +136,7 @@ export function UsageTimeline({ refreshKey }: UsageTimelineProps) {
     ? model.series.reduce((sum, entry, index) => (visible[index] ? sum + entry.total : sum), 0)
     : 0;
   const activeBuckets = model ? model.buckets.filter((bucket) => bucket.point).length : 0;
-  const otherLabel = t('usage.timeline_other');
+  const otherLabel = t('usage.timeline_rest');
   const metricUnavailable = metric === 'cost' && data !== null && !data.pricingAvailable;
 
   return (

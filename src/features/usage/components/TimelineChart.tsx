@@ -67,7 +67,7 @@ export function TimelineChart({ model, view, metric, visible, windowMs }: Timeli
   const { buckets, series, stepMs } = model;
   const count = buckets.length;
   const locale = i18n.language;
-  const otherLabel = t('usage.timeline_other');
+  const otherLabel = t('usage.timeline_rest');
 
   const formatValue = (value: number, compact = true) => {
     if (metric === 'cost') return formatUsd(value, locale);
